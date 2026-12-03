@@ -31,6 +31,10 @@ I like building things that people actually find useful. I have built a campus s
 
 **Also:** BoxLang · BoxLang AI · OAuth 2.0 · OpenAI API · REST API design
 
+## Certifications
+
+![Harvard CS50P](https://img.shields.io/badge/Harvard_CS50P-A51C30?style=for-the-badge&logo=python&logoColor=white)
+
 ## Currently Learning
 
 - System Design
