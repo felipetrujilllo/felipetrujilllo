@@ -92,6 +92,8 @@ Built in a 27-hour hackathon (Ortus Solutions x FIU Tech Talent Academy) by a 4-
     <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com/?user=felipetrujilllo&theme=default">
     <img alt="GitHub Streak" src="https://streak-stats.demolab.com/?user=felipetrujilllo&theme=default" width="100%">
   </picture>
+  <br><br>
+  <a href="https://u8views.com/github/felipetrujilllo"><img alt="Profile views" src="https://u8views.com/api/v1/github/profiles/181688130/views/day-week-month-total-count.svg" width="100%"></a>
 </td>
 </tr>
 </table>
