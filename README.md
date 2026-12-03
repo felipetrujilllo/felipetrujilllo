@@ -82,23 +82,16 @@ Built in a 27-hour hackathon (Ortus Solutions x FIU Tech Talent Academy) by a 4-
 
 <table>
 <tr>
-<td width="50%" valign="top">
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=felipetrujilllo&layout=compact)
-
+<td width="55%" valign="middle">
+  <img alt="Contributions calendar" src="assets/isocalendar.svg" width="100%">
 </td>
-<td width="50%" valign="top">
-
-<p align="left">
+<td width="45%" valign="top">
+  <img alt="Top Languages" src="assets/languages.svg" width="100%">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=felipetrujilllo&theme=dark">
     <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com/?user=felipetrujilllo&theme=default">
-    <img alt="GitHub Streak" src="https://streak-stats.demolab.com/?user=felipetrujilllo&theme=default">
+    <img alt="GitHub Streak" src="https://streak-stats.demolab.com/?user=felipetrujilllo&theme=default" width="100%">
   </picture>
-</p>
-
 </td>
 </tr>
 </table>
-
-![Contributions calendar](assets/isocalendar.svg)
