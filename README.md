@@ -100,3 +100,5 @@ Built in a 27-hour hackathon (Ortus Solutions x FIU Tech Talent Academy) by a 4-
 </td>
 </tr>
 </table>
+
+![Contributions calendar](assets/isocalendar.svg)
