@@ -10,6 +10,10 @@ I like building things that people actually find useful. I have built a campus s
 - 🛠️ Project Lead Full Stack Engineer @ INIT Build — steering a 10-developer team through sprint planning to production releases
 - 🖥️ Previously IT/AV Technician @ FIU — kept campus infrastructure running before I started building software on top of it
 
+<table>
+<tr>
+<td width="50%" valign="top">
+
 ## Tech Stack
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
@@ -43,6 +47,15 @@ I like building things that people actually find useful. I have built a campus s
 - Python <img src="https://skillicons.dev/icons?i=py" title="Python" height="20"/>
 - Cloud Platforms (AWS) <img src="https://skillicons.dev/icons?i=aws" title="AWS" height="20"/>
 
+## Connect
+
+- Portfolio: [felipetrujillo.vercel.app](https://felipetrujillo.vercel.app/)
+- LinkedIn: [linkedin.com/in/felipetrujillo](https://linkedin.com/in/felipetrujillo)
+- Email: felitruavi@gmail.com
+
+</td>
+<td width="50%" valign="top">
+
 ## Featured Projects
 
 ### [CORE (Study Planner)](https://trycore.vercel.app/)
@@ -61,18 +74,24 @@ Built in a 27-hour hackathon (Ortus Solutions x FIU Tech Talent Academy) by a 4-
 `Linux` · `Docker` · `NGINX`
 2-node cluster and NAS running 6 containerized services with 99% uptime via Docker pipelines and NGINX reverse proxies. RAID 1 array cuts hosting costs by $60/month while providing redundant storage.
 
-## Connect
-
-- Portfolio: [felipetrujillo.vercel.app](https://felipetrujillo.vercel.app/)
-- LinkedIn: [linkedin.com/in/felipetrujillo](https://linkedin.com/in/felipetrujillo)
-- Email: felitruavi@gmail.com
+</td>
+</tr>
+</table>
 
 ## GitHub Stats
 
-<img align="left" width="55%" alt="Contributions calendar" src="assets/isocalendar.svg">
-<img width="44%" alt="Top Languages" src="assets/languages.svg">
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=felipetrujilllo&theme=dark">
-  <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com/?user=felipetrujilllo&theme=default">
-  <img width="44%" alt="GitHub Streak" src="https://streak-stats.demolab.com/?user=felipetrujilllo&theme=default">
-</picture>
+<table>
+<tr>
+<td width="55%" valign="middle">
+  <img alt="Contributions calendar" src="assets/isocalendar.svg" width="100%">
+</td>
+<td width="45%" valign="top">
+  <img alt="Top Languages" src="assets/languages.svg" width="100%">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=felipetrujilllo&theme=dark">
+    <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com/?user=felipetrujilllo&theme=default">
+    <img alt="GitHub Streak" src="https://streak-stats.demolab.com/?user=felipetrujilllo&theme=default" width="100%">
+  </picture>
+</td>
+</tr>
+</table>
