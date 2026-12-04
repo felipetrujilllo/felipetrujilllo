@@ -4,11 +4,11 @@ CS student at Florida International University, building full-stack applications
 
 ## About
 
-I like building things that people actually find useful. I have built a campus scheduling tool with real  users, a scam-detection extension that took 1st place at a small hackathon, an AI agent pipeline shipped in 27 hours. Most of my work sits in between full-stack software engineering and applied AI. I'm drawn to the parts of a system most people skip: the API contracts, the deploy pipeline, the infra underneath it all, or the server humming in the corner no one wants to maintain.
+I build things people actually use: a campus planner with real users, a scam-detection extension that won 1st place at a hackathon, and an AI agent pipeline shipped in 27 hours. I work between full-stack engineering and applied AI, and I like the parts most people skip: API contracts, deploy pipelines and the infrastructure underneath.
 
-- 🎓 BS Computer Science @ Florida International University — GPA 3.72, expected December 2027
-- 🛠️ Project Lead Full Stack Engineer @ INIT Build — steering a 10-developer team through sprint planning to production releases
-- 🖥️ Previously IT/AV Technician @ FIU — kept campus infrastructure running before I started building software on top of it
+- BS Computer Science @ FIU, GPA 3.72, graduating December 2027
+- Project Lead @ INIT Build, leading a 10-developer team from sprint planning to production
+- Open Source Contributor for BoxLang, 
 
 <table>
 <tr>
