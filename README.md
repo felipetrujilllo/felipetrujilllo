@@ -5,7 +5,7 @@ CS student at Florida International University, building full-stack applications
 ## About
 - BS Computer Science @ FIU, GPA 3.72, graduating December 2027
 - Project Lead @ INIT Build, leading a 10-developer team from sprint planning to production
-- Open Source Contributor for BoxLang, 
+- Open Source Contributor for BoxLang / Ortus Solutions
 
 <table>
 <tr>
