@@ -3,9 +3,6 @@
 CS student at Florida International University, building full-stack applications and infrastructure. Currently seeking **Summer 2027 SWE internships**.
 
 ## About
-
-I build things people actually use: a campus planner with real users, a scam-detection extension that won 1st place at a hackathon, and an AI agent pipeline shipped in 27 hours. I work between full-stack engineering and applied AI, and I like the parts most people skip: API contracts, deploy pipelines and the infrastructure underneath.
-
 - BS Computer Science @ FIU, GPA 3.72, graduating December 2027
 - Project Lead @ INIT Build, leading a 10-developer team from sprint planning to production
 - Open Source Contributor for BoxLang, 
